@@ -9,4 +9,4 @@ Sitio estático publicado en https://buonarda.netlify.app/ (Netlify publica solo
 
 ## Publicación
 
-El repo es privado y Netlify (plan gratuito) solo publica commits cuyo autor sea la cuenta dueña (`dngdimness`). Los commits con otro autor fallan con "Unrecognized Git contributor".
+El repo es público y Netlify publica solo cada commit en `main` (actualizado 2026-12-22).
