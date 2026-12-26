@@ -149,7 +149,7 @@ a:hover { color: var(--rojo-oscuro); }
 }
 .card-photo img {
   width: 115%;
-  max-width: 340px;
+  max-width: 356px;
   height: auto;
   display: block;
   margin-top: -48px;
